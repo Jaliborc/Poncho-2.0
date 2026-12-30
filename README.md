@@ -1,4 +1,4 @@
-# Poncho-2.0 :running_shirt_with_sash:
+# Poncho-2.0 🎽
 [![Patreon](http://img.shields.io/badge/news%20&%20rewards-patreon-ff4d42)](https://www.patreon.com/jaliborc)
 [![Paypal](http://img.shields.io/badge/donate-paypal-1d3fe5)](https://www.paypal.me/jaliborc)
 [![Discord](http://img.shields.io/badge/discuss-discord-5865F2)](https://bit.ly/discord-jaliborc)
@@ -37,4 +37,4 @@ frame:Release()
 
 ### More Information
 For a quick guide on writting classes using Poncho and an API reference check [the wiki](https://github.com/Jaliborc/Poncho-2.0/wiki).  
-If you use this library, please list it as one of your dependencies in the CurseForge admin system. It's a big help! :+1:
+If you use this library, please list it as one of your dependencies in the CurseForge admin system. It's a big help! 👍
